@@ -1,0 +1,12 @@
+<div class ="education-item">
+	<h1 class = "education-title" >
+	{{ include.item.title }} 
+		<span>—</span> 
+		<span class = "education-institution">{{ include.item.institution }}</span> 
+		<span class = "education-date">{{ include.item.dateText }}</span>
+	</h1>
+
+	<div class = "education-description">
+		{{ include.item.description | markdownify}}
+	</div> 
+</div>

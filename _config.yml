@@ -1,0 +1,20 @@
+collections:
+  workExperienceItems:
+    output: true
+    
+  personalProjectItems:
+    output: true
+    
+  educationItems:
+   output: true
+   
+  personalProjects:
+   output: true 
+   permalink: /personalProjects/:name/
+   
+defaults:
+  - scope:
+      path: ""
+      type: personalProjects
+    values:
+      layout: personalProject
