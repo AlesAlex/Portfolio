@@ -30,7 +30,7 @@ And this is what it looks like in Unity, using an editor tool I created to pre-v
 without needing to execute the game.
 
 <video style = "width : 100%" controls controls>
-  <source src="/videos/personalProjects/timeRewind/SpikyPole.mp4" type="video/mp4">
+  <source src="../../videos/personalProjects/timeRewind/SpikyPole.mp4" type="video/mp4">
 </video>
 
 To further improve the memory usage I also implemented a delta optimization algorithm that only stores the values of the mutable variables if they have changed in the last frame
@@ -53,8 +53,8 @@ So, in the end, my delta optimization implementation resulted in a trade-off bet
 
 Here are some screenshots of the final result:
 
-![](/images/personalProjects/TimeRewind/TimeRewind1.png){: .zoomable : width="500px"}
-![](/images/personalProjects/TimeRewind/TimeRewind2.png){: .zoomable : width="500px"}
-![](/images/personalProjects/TimeRewind/TimeRewind3.png){: .zoomable : width="500px"}
-![](/images/personalProjects/TimeRewind/TimeRewind4.png){: .zoomable : width="500px"}
-![](/images/personalProjects/TimeRewind/TimeRewind5.png){: .zoomable : width="500px"}
+![]({{"/images/personalProjects/TimeRewind/TimeRewind1.png" | relative_url }}){: .zoomable : width="500px"}
+![]({{"/images/personalProjects/TimeRewind/TimeRewind2.png" | relative_url }}){: .zoomable : width="500px"}
+![]({{"/images/personalProjects/TimeRewind/TimeRewind3.png" | relative_url }}){: .zoomable : width="500px"}
+![]({{"/images/personalProjects/TimeRewind/TimeRewind4.png" | relative_url }}){: .zoomable : width="500px"}
+![]({{"/images/personalProjects/TimeRewind/TimeRewind5.png" | relative_url }}){: .zoomable : width="500px"}
