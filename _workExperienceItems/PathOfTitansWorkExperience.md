@@ -1,7 +1,7 @@
 ---
 orderNumber : 2
-imagePath : "images/workExperience/PathOfTitans.png"
-companyLogoPath : "images/workExperience/AlderonGamesLogo.png"
+imagePath : "images/workExperience/PathOfTitans.webp"
+companyLogoPath : "images/workExperience/AlderonGamesLogo.webp"
 dateText : "DEC 2023 - JUL 2024"
 company : "Alderon Games"
 role :  "Gameplay Programmer"

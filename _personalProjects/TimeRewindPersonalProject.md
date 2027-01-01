@@ -53,8 +53,8 @@ So, in the end, my delta optimization implementation resulted in a trade-off bet
 
 Here are some screenshots of the final result:
 
-![]({{"/images/personalProjects/TimeRewind/TimeRewind1.png" | relative_url }}){: .zoomable : width="500px"}
-![]({{"/images/personalProjects/TimeRewind/TimeRewind2.png" | relative_url }}){: .zoomable : width="500px"}
-![]({{"/images/personalProjects/TimeRewind/TimeRewind3.png" | relative_url }}){: .zoomable : width="500px"}
-![]({{"/images/personalProjects/TimeRewind/TimeRewind4.png" | relative_url }}){: .zoomable : width="500px"}
-![]({{"/images/personalProjects/TimeRewind/TimeRewind5.png" | relative_url }}){: .zoomable : width="500px"}
+![]({{"/images/personalProjects/TimeRewind/TimeRewind1.webp" | relative_url }}){: .zoomable : width="500px"}
+![]({{"/images/personalProjects/TimeRewind/TimeRewind2.webp" | relative_url }}){: .zoomable : width="500px"}
+![]({{"/images/personalProjects/TimeRewind/TimeRewind3.webp" | relative_url }}){: .zoomable : width="500px"}
+![]({{"/images/personalProjects/TimeRewind/TimeRewind4.webp" | relative_url }}){: .zoomable : width="500px"}
+![]({{"/images/personalProjects/TimeRewind/TimeRewind5.webp" | relative_url }}){: .zoomable : width="500px"}

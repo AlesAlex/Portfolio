@@ -1,7 +1,7 @@
 ---
 orderNumber : 1
-imagePath : "images/workExperience/Dinopolis.png"
-companyLogoPath : "images/workExperience/SngularLogo.png"
+imagePath : "images/workExperience/Dinopolis.webp"
+companyLogoPath : "images/workExperience/SngularLogo.webp"
 dateText : "FEB 2022 - DEC 2023"
 company : "SNGULAR Studios"
 role :  "AI & Animation Programmer"

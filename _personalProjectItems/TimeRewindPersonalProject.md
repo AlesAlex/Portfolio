@@ -1,6 +1,6 @@
 ---
 orderNumber : 2
-imagePath : "images/personalProjects/TimeRewind.png"
+imagePath : "images/personalProjects/TimeRewind.webp"
 title : "Time Rewind recreation"
 projectMDFileName : "TimeRewindPersonalProject"
 githubLink : "https://github.com/AlexBlackfrost/Prince-of-Persia-Time-Rewind"

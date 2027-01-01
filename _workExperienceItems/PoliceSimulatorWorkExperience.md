@@ -1,7 +1,7 @@
 ---
 orderNumber : 4
-imagePath : "images/workExperience/PoliceSimulator.png"
-companyLogoPath : "images/workExperience/GRIPLogo.png"
+imagePath : "images/workExperience/PoliceSimulator.webp"
+companyLogoPath : "images/workExperience/GRIPLogo.webp"
 dateText : "NOV 2025 - PRESENT"
 company : "GRIP STUDIOS"
 role :  "AI Game Programmer"

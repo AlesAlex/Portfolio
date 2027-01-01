@@ -1,7 +1,7 @@
 ---
 orderNumber : 3
-imagePath : "images/workExperience/RangersPath.png"
-companyLogoPath : "images/workExperience/GRIPLogo.png"
+imagePath : "images/workExperience/RangersPath.webp"
+companyLogoPath : "images/workExperience/GRIPLogo.webp"
 dateText : "NOV 2024 - NOV 2025"
 company : "GRIP STUDIOS"
 role :  "AI Game Programmer"
