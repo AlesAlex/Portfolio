@@ -2,7 +2,7 @@
 	<div class = "personal-project-item-image">
 		{% assign personalProject = site.personalProjects | where: "slug", include.item.projectMDFileName | first %}
 		<a href = {{ personalProject.url | relative_url }}>
-			<img class = "personal-project-item-main-image" src = {{include.item.imagePath}}/>
+			<img class = "personal-project-item-main-image" src = "{{include.item.imagePath}}"/>
 		</a>
 	</div>
 	
