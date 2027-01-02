@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>hugo-video | Portfolio</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="hugo-video" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Portfolio site" />
+<meta property="og:description" content="Portfolio site" />
+<link rel="canonical" href="http://localhost:4000/themes/hugo-video/" />
+<meta property="og:url" content="http://localhost:4000/themes/hugo-video/" />
+<meta property="og:site_name" content="Portfolio" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="hugo-video" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Portfolio site","headline":"hugo-video","url":"http://localhost:4000/themes/hugo-video/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/assets/css/style.css?v=73f981f06f6ae13c38e80730643843f27fb92132">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="http://localhost:4000/">Portfolio</a></h1>
+      
+
+      <h1 id="hugo-video">hugo-video</h1>
+
+<!-- [![Awesome](https://awesome.re/badge.svg)](https://github.com/budparr/awesome-hugo) -->
+
+<h2 id="about">About</h2>
+
+<p>This <a href="https://gohugo.io">Hugo</a> theme component provides a shortcode: <code class="language-plaintext highlighter-rouge">video</code> for embedding videos using the <a href="https://devdocs.io/html/element/video">HTML video element</a>.</p>
+
+<p>It comes with english, french, german, russian, japanese, korean and polish localization. Other languages welcome! Send your pull request.</p>
+
+<h2 id="features">Features</h2>
+
+<p>This shortcode uses Hugo <a href="https://gohugo.io/content-management/page-resources/">Page Resources</a>. The video to display <strong>must be placed in the <a href="https://gohugo.io/content-management/page-bundles/">page bundle</a></strong>.</p>
+
+<p>The shortcode takes one mandatory argument: the filename of the video file to display, <strong>without the extension</strong>. It detects automatically if several versions of the file exists in the page bundle, and add accordingly the multiple <code class="language-plaintext highlighter-rouge">src</code> tags. When an image file with the same filename is also present in the page bundle, it is automatically used as a poster frame.</p>
+
+<p>When the browser doesn’t support the <a href="https://devdocs.io/html/element/video">HTML video element</a>, the shortcode displays a localized notice allowing the video download for local playing.</p>
+
+<p>Following video formats are supported:</p>
+<ul>
+  <li>MP4 (extension <code class="language-plaintext highlighter-rouge">.mp4</code> or <code class="language-plaintext highlighter-rouge">.m4v</code>)</li>
+  <li>WebM, (extension <code class="language-plaintext highlighter-rouge">.webm</code>)</li>
+  <li>Ogg, (extension <code class="language-plaintext highlighter-rouge">.ogv</code>)</li>
+</ul>
+
+<p>Default values:</p>
+<ul>
+  <li>Browser’s default controls are displayed (<code class="language-plaintext highlighter-rouge">controls</code> attribute is always included)</li>
+  <li>Video can be preloaded (<code class="language-plaintext highlighter-rouge">preload="auto"</code> attribute is always included)</li>
+  <li>Video width is 100% (<code class="language-plaintext highlighter-rouge">width="100%"</code> attribute is included); this can be changed by indicating the desired width when calling the shortcode, see example below)</li>
+  <li>Video height attribute is not set by default, but can be explicitly set by indicating the desired height in pixels (i.e. <code class="language-plaintext highlighter-rouge">height="640"</code>); credit goes to Evgeny Kuznetsov for this feature</li>
+  <li>Following other video attributes can be set: <code class="language-plaintext highlighter-rouge">muted="true"</code>, <code class="language-plaintext highlighter-rouge">autoplay="true"</code> and <code class="language-plaintext highlighter-rouge">loop="true"</code>. Credit goes to Tom McKenzie for this feature</li>
+  <li>Default settings are used for other video attributes</li>
+</ul>
+
+<p>When no video file of the given name is found in the supported format (see above), the shortcode <strong>intentionally fails</strong> with a <code class="language-plaintext highlighter-rouge">No valid video file with filename &lt;filename&gt; found.</code> error.</p>
+
+<h2 id="usage">Usage</h2>
+
+<ol>
+  <li>Add the <code class="language-plaintext highlighter-rouge">hugo-video</code> as a submodule to be able to get upstream changes later
+    <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code> git submodule add https://github.com/martignoni/hugo-video.git themes/hugo-video
+</code></pre></div>    </div>
+  </li>
+  <li>Add <code class="language-plaintext highlighter-rouge">hugo-video</code> as the left-most element of the <code class="language-plaintext highlighter-rouge">theme</code> list variable in your site’s or theme’s configuration file <code class="language-plaintext highlighter-rouge">config.yaml</code> or <code class="language-plaintext highlighter-rouge">config.toml</code>. Example, with <code class="language-plaintext highlighter-rouge">config.yaml</code>:
+    <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code> <span class="na">theme</span><span class="pi">:</span> <span class="pi">[</span><span class="s2">"</span><span class="s">hugo-video"</span><span class="pi">,</span> <span class="s2">"</span><span class="s">my-theme"</span><span class="pi">]</span>
+</code></pre></div>    </div>
+    <p>or, with <code class="language-plaintext highlighter-rouge">config.toml</code>,</p>
+    <div class="language-toml highlighter-rouge"><div class="highlight"><pre class="highlight"><code> <span class="py">theme</span> <span class="p">=</span> <span class="p">[</span><span class="s">"hugo-video"</span><span class="p">,</span> <span class="s">"my-theme"</span><span class="p">]</span>
+</code></pre></div>    </div>
+  </li>
+  <li>Place your video file(s) in the <a href="https://gohugo.io/content-management/page-bundles/">page bundle</a> of your post.</li>
+  <li>In your site, use the shortcode, this way, indicating the video filename <strong>without its extension</strong>. If your video file is <code class="language-plaintext highlighter-rouge">my-beautiful-screencast.mp4</code>, type this:
+    <div class="language-go highlighter-rouge"><div class="highlight"><pre class="highlight"><code>    
+</code></pre></div>    </div>
+    <p>or</p>
+    <div class="language-go highlighter-rouge"><div class="highlight"><pre class="highlight"><code>    
+</code></pre></div>    </div>
+  </li>
+</ol>
+
+<h3 id="thanks">Thanks</h3>
+
+<ul>
+  <li>To <a href="https://github.com/grrowl">Tom McKenzie</a>, for implementing <code class="language-plaintext highlighter-rouge">muted</code>, <code class="language-plaintext highlighter-rouge">autoplay</code> and <code class="language-plaintext highlighter-rouge">loop</code> video attributes support.</li>
+  <li>To <a href="https://github.com/OlafHaag">Olaf Haag</a>, <a href="https://github.com/plett">Paul Lettington</a> and <a href="https://github.com/cmahnke">Christian Mahnke</a>, for raising and fixing some bugs.</li>
+  <li>To <a href="https://github.com/ark0f">Arsenii Lyashenko</a>, for implementing <code class="language-plaintext highlighter-rouge">controls</code> disabling option and for providing the russian localization.</li>
+  <li>To <a href="https://github.com/nekr0z">Evgeny Kuznetsov</a>, for implementing <code class="language-plaintext highlighter-rouge">height</code> optional attribute.</li>
+  <li>To <a href="https://github.com/ahandsel">Genji Fujimori</a>, for providing the japanese localization.</li>
+  <li>To <a href="https://github.com/cnaa97">Junho Park</a>, for providing the korean localization.</li>
+  <li>To <a href="https://github.com/D00NIK">Dominik Palula</a>, for providing the polish localization.</li>
+</ul>
+
+<h3 id="licence">Licence</h3>
+
+<p>Copyright © 2019 onwards, Nicolas Martignoni nicolas@martignoni.net.</p>
+
+<p>All the source code is licensed under GPL 3 or any later version</p>
+
+<p>This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version. This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
+
+
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>

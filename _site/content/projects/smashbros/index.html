@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Portfolio | Portfolio site</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Portfolio" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Portfolio site" />
+<meta property="og:description" content="Portfolio site" />
+<link rel="canonical" href="http://localhost:4000/content/projects/smashbros/" />
+<meta property="og:url" content="http://localhost:4000/content/projects/smashbros/" />
+<meta property="og:site_name" content="Portfolio" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Portfolio" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Portfolio site","headline":"Portfolio","url":"http://localhost:4000/content/projects/smashbros/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/assets/css/style.css?v=73f981f06f6ae13c38e80730643843f27fb92132">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="http://localhost:4000/">Portfolio</a></h1>
+      
+
+      <p>+++
+title = “Smash Bros. x Among Us Prototype”
+image=”img/SmashBrosXAmongUs.png”
+description = “Recreated the core mechanics of Smash Bros. and added Among Us’ crewmate as a playable character.”
+weight=3
+DisplayNextAndPrevious=true
++++</p>
+
+<iframe class="work-box-shadow" width="700" height="394" src="https://www.youtube.com/embed/U9WdBFNQQxM?si=l8m_gS6dNNn6Nztd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
+
+<p>Created the core mechanics of a platformer fighter like Smash Bros. in Unity. Then, I added Crewmate from Among Us as a playable character.
+I programmed all the prototype’s features and created all the art assets (3D models, textures, animations and VFX) from scratch except for the background video. 
+The only assets I used from the original games were some of the SFX you can hear in the trailer.</p>
+
+<h3> Character controller </h3>
+
+<p>I created a state machine to define the behavior of the different attacks in a modular way. This also improved code reusability, allowing me to use very similar
+attack implementations for different characters without rewriting code.</p>
+
+<p>For the character movement, I implemented it using a kinematic rigidbody with a capsule collider. To ensure that gameplay feels the same even at low framerates, I
+used the velocity verlted algorithm to compute the movement equations in actions such as jumping.</p>
+
+<p>To read player inputs, I used and extended Unity’s New Input System. To implement the popular “tilt-to-run” behavior on gamepads, I programmed a custom <code class="language-plaintext highlighter-rouge">IInputInteraction</code>.</p>
+
+<h3> Combat system</h3>
+
+<p>I implemented the following set of attacks/actions for both characters:</p>
+
+<ul>
+  <li>3 Jab attacks.</li>
+  <li>Forward and Up tilt attacks.</li>
+  <li>Foward and Up smash atacks.</li>
+  <li>Neutral, Forward, Back and Up air attacks.</li>
+  <li>Neutral, Side, Up and Down special attacks.</li>
+  <li>Shielding.</li>
+</ul>
+
+<p>The damage detection is performed using hitboxes and hurtboxes defined with Unity’s collider components. I took the data from <a href="https://ultimateframedata.com/mario" target="_blank">ultimateframedata.com</a>
+as a reference to position and activate the hitboxes and hurtboxes.</p>
+
+<p>I implemented damage and knockback formulas using the original game’s formulas which can be found in the smash bros wiki:</p>
+<ul>
+  <li><a href="https://ultimateframedata.com/mario">Sakurai angle</a>.</li>
+  <li><a href="https://www.ssbwiki.com/Knockback#Angle_indicator" target="_blank">Knockback formula and variables</a>.</li>
+</ul>
+
+<h3> Camera system </h3>
+
+<p>I used Unity’s Cinemachine package to implement the camera behavior. The camera frames the two fighters and zooms in and out depending on their distance from each other.
+I also used additional component, such as a camera confiner to limit the camera movement, and a screen shake component to improve game-feel and damage feedback.</p>
+
+<h3> User Interface </h3>
+
+<p>I developed the interface using Unity’s standard UI components. I didn’t use UI Toolkit or any similar libraries. 
+However, I did use <a href="https://dotween.demigiant.com/" target="_blank">DOTween</a> tweening library, which proved to be very helpful to program the damage indicators animations.</p>
+
+<h3> Artificial Intelligence </h3>
+
+<p>The AI implementation does not follow any known pattern like a behavior tree or any kind of planner. It takes decisions periodically by assigning a weight 
+to each of the available actions and then executing the action highest weighted action. The weights assigned to the actions are calculated using the AI’s context:
+ distance to the battlefield, distance to the player, health values, shield size, etc.</p>
+
+<p>&lt;/br&gt;</p>
+
+
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>

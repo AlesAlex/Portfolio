@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Creative portfolio theme for hugo | Portfolio</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Creative portfolio theme for hugo" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Portfolio site" />
+<meta property="og:description" content="Portfolio site" />
+<link rel="canonical" href="http://localhost:4000/themes/hugo-creative-portfolio-theme/" />
+<meta property="og:url" content="http://localhost:4000/themes/hugo-creative-portfolio-theme/" />
+<meta property="og:site_name" content="Portfolio" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Creative portfolio theme for hugo" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"Portfolio site","headline":"Creative portfolio theme for hugo","url":"http://localhost:4000/themes/hugo-creative-portfolio-theme/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/assets/css/style.css?v=73f981f06f6ae13c38e80730643843f27fb92132">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="http://localhost:4000/">Portfolio</a></h1>
+      
+
+      <h1 id="creative-portfolio-theme-for-hugo">Creative portfolio theme for hugo</h1>
+
+<p><a href="https://travis-ci.org/kishaningithub/hugo-creative-portfolio-theme"><img src="https://travis-ci.org/kishaningithub/hugo-creative-portfolio-theme.svg?branch=master" alt="Build Status" /></a>
+<a href="https://gitter.im/hugo-creative-portfolio-theme/Lobby?utm_source=badge&amp;utm_medium=badge&amp;utm_campaign=pr-badge&amp;utm_content=badge"><img src="https://badges.gitter.im/hugo-creative-portfolio-theme/Lobby.svg" alt="Join the chat at https://gitter.im/hugo-creative-portfolio-theme/Lobby" /></a>
+<a href="https://www.paypal.me/kishansh/5"><img src="https://img.shields.io/badge/☕-Buy%20me%20a%20coffee-blue.svg" alt="Buy me a coffee" /></a></p>
+
+<p>Creative portfolio is a clean and elegant template mainly made for designers and creatives but can be easily transformed into a generic website.</p>
+
+<p>This Hugo theme was ported from <a href="https://bootstrapious.com/p/creative-portfolio">Bootstrapious</a> for training and fun. It has a very nice landing page, a comments system by Disqus, contact forms by Formspree and Google Analytics.</p>
+
+<p><img src="https://raw.githubusercontent.com/kishaningithub/hugo-creative-portfolio-theme/master/images/screenshot.png" alt="screenshot" /></p>
+
+<h2 id="installation">Installation</h2>
+
+<p>Go to the directory where you have your Hugo site and run:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">mkdir </span>themes
+<span class="nb">cd </span>themes
+git clone https://github.com/kishaningithub/hugo-creative-portfolio-theme.git
+<span class="nb">rm</span> <span class="nt">-rf</span> hugo-creative-portfolio-theme/.git
+</code></pre></div></div>
+
+<p>For more information read the official <a href="https://gohugo.io/overview/installing/">setup guide</a> of Hugo.</p>
+
+<h2 id="configuration">Configuration</h2>
+
+<p>After installing the Creative portfolio theme successfully, i recommend you to take a look at the <a href="https://github.com/kishaningithub/hugo-creative-portfolio-theme/tree/master/exampleSite">exampleSite</a> directory. You will find a working Hugo site configured with the Creative portfolio theme that you can use as a starting point for your site.</p>
+
+<p>First, let’s take a look at the <a href="https://github.com/kishaningithub/hugo-creative-portfolio-theme/tree/master/exampleSite/config.toml">config.toml</a>. It will be useful to learn how to customize your site. Feel free to play around with the settings.</p>
+
+<h3 id="style">Style</h3>
+
+<p>You can change the color of the theme by modifying the following key.</p>
+
+<div class="language-toml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="py">style</span> <span class="p">=</span> <span class="s">"default"</span>
+</code></pre></div></div>
+
+<p>Available options are: <code class="language-plaintext highlighter-rouge">default</code> (pink), <code class="language-plaintext highlighter-rouge">blue</code>, <code class="language-plaintext highlighter-rouge">green</code>, <code class="language-plaintext highlighter-rouge">pink</code>, <code class="language-plaintext highlighter-rouge">red</code>, <code class="language-plaintext highlighter-rouge">sea</code>, <code class="language-plaintext highlighter-rouge">violet</code>.</p>
+
+<h3 id="more-style-customizations">More style customizations?</h3>
+
+<p>Create <code class="language-plaintext highlighter-rouge">css/custom.css</code> in your <code class="language-plaintext highlighter-rouge">&lt;&lt;base dir&gt;&gt;/static</code> folder and add all your custom styling.</p>
+
+<h3 id="comments">Comments</h3>
+
+<p>The optional comments system is powered by <a href="https://disqus.com">Disqus</a>. If you want to enable comments, create an account in Disqus and write down your shortname.</p>
+
+<div class="language-toml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="py">disqusShortname</span> <span class="p">=</span> <span class="s">"your-disqus-short-name"</span>
+</code></pre></div></div>
+
+<p>You can disable the comments system by leaving the <code class="language-plaintext highlighter-rouge">disqusShortname</code> empty.</p>
+
+<h3 id="google-analytics">Google Analytics</h3>
+
+<p>You can optionally enable Google Analytics. Type your tracking code in the ``.</p>
+
+<div class="language-toml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="py">googleAnalytics</span> <span class="p">=</span> <span class="s">"UA-XXXXX-X"</span>
+</code></pre></div></div>
+
+<p>Leave the <code class="language-plaintext highlighter-rouge">googleAnalytics</code> key empty to disable it.</p>
+
+<h3 id="make-the-contact-form-working">Make the contact form working</h3>
+
+<p>Since this page will be static, you can use <a href="//formspree.io/">formspree.io</a> as proxy to send the actual email. Each month, visitors can send you up to one thousand emails without incurring extra charges. Begin the setup by following the steps below:</p>
+
+<ol>
+  <li>Enter your email address under ‘email’ in the <a href="https://github.com/kishaningithub/hugo-creative-portfolio-theme/tree/master/exampleSite/config.toml"><code class="language-plaintext highlighter-rouge">config.toml</code></a></li>
+  <li>Upload the generated site to your server</li>
+  <li>Send a dummy email yourself to confirm your account</li>
+  <li>Click the confirm link in the email from <a href="//formspree.io/">formspree.io</a></li>
+  <li>You’re done. Happy mailing!</li>
+</ol>
+
+<h3 id="nearly-finished">Nearly finished</h3>
+
+<p>In order to see your site in action, run Hugo’s built-in local server.</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>hugo server
+</code></pre></div></div>
+
+<p>Now enter <a href="http://localhost:1313"><code class="language-plaintext highlighter-rouge">localhost:1313</code></a> in the address bar of your browser.</p>
+
+<h2 id="deployment">Deployment</h2>
+
+<ul>
+  <li><a href="https://github.com/kishaningithub/hugo-creative-portfolio-theme/wiki/Deploying-to-Amazon-S3">Deploying to Amazon S3</a></li>
+</ul>
+
+<h2 id="base-theme-version-from-bootstrapious">Base theme version (From bootstrapious)</h2>
+
+<ul>
+  <li>1.0</li>
+</ul>
+
+<h2 id="contributing">Contributing</h2>
+
+<p>Have you found a bug or got an idea for a new feature? Feel free to use the <a href="https://github.com/kishaningithub/hugo-creative-portfolio-theme/issues">issue tracker</a> to let me know. Or make directly a <a href="https://github.com/kishaningithub/hugo-creative-portfolio-theme/pulls">pull request</a>.</p>
+
+<h2 id="license">License</h2>
+
+<p>This port is released under the MIT License. Check the <a href="https://bootstrapious.com/p/creative-portfolio">original theme license</a> for additional licensing information.</p>
+
+<h2 id="thanks">Thanks</h2>
+
+<p>Thanks to <a href="https://github.com/spf13">Steve Francia</a> for creating Hugo and the awesome community around the project. And also thanks to <a href="http://bootstrapious.com/">Bootstrapious</a> for creating this awesome theme.</p>
+
+
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>
